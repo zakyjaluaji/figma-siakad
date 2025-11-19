@@ -1,0 +1,386 @@
+{
+  "animations": {
+    "pageTransition": {
+      "initial": {
+        "opacity": 0,
+        "y": 20
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0
+      },
+      "exit": {
+        "opacity": 0,
+        "y": -20
+      },
+      "transition": {
+        "duration": 0.3,
+        "ease": "easeInOut"
+      }
+    },
+    "fadeIn": {
+      "initial": {
+        "opacity": 0
+      },
+      "animate": {
+        "opacity": 1
+      },
+      "transition": {
+        "duration": 0.3
+      }
+    },
+    "slideInFromRight": {
+      "initial": {
+        "x": 100,
+        "opacity": 0
+      },
+      "animate": {
+        "x": 0,
+        "opacity": 1
+      },
+      "transition": {
+        "duration": 0.4,
+        "ease": "easeOut"
+      }
+    },
+    "slideInFromLeft": {
+      "initial": {
+        "x": -100,
+        "opacity": 0
+      },
+      "animate": {
+        "x": 0,
+        "opacity": 1
+      },
+      "transition": {
+        "duration": 0.4,
+        "ease": "easeOut"
+      }
+    },
+    "slideDown": {
+      "initial": {
+        "height": 0,
+        "opacity": 0
+      },
+      "animate": {
+        "height": "auto",
+        "opacity": 1
+      },
+      "exit": {
+        "height": 0,
+        "opacity": 0
+      },
+      "transition": {
+        "duration": 0.3
+      }
+    },
+    "scaleIn": {
+      "initial": {
+        "scale": 0.8,
+        "opacity": 0
+      },
+      "animate": {
+        "scale": 1,
+        "opacity": 1
+      },
+      "transition": {
+        "duration": 0.2,
+        "ease": "easeOut"
+      }
+    },
+    "bounce": {
+      "animate": {
+        "y": [0, -10, 0]
+      },
+      "transition": {
+        "duration": 0.6,
+        "repeat": "Infinity",
+        "repeatType": "loop"
+      }
+    },
+    "pulse": {
+      "animate": {
+        "scale": [1, 1.05, 1]
+      },
+      "transition": {
+        "duration": 2,
+        "repeat": "Infinity",
+        "repeatType": "loop"
+      }
+    }
+  },
+  "menu": {
+    "submenuToggle": {
+      "duration": 0.3,
+      "ease": "easeInOut"
+    },
+    "iconRotation": {
+      "collapsed": 0,
+      "expanded": 90,
+      "duration": 0.3
+    },
+    "hoverEffect": {
+      "scale": 1.02,
+      "transition": {
+        "duration": 0.2
+      }
+    }
+  },
+  "sidebar": {
+    "toggle": {
+      "duration": 0.3,
+      "ease": "easeInOut"
+    },
+    "collapseAnimation": {
+      "width": {
+        "expanded": "280px",
+        "collapsed": "80px"
+      },
+      "transition": {
+        "duration": 0.3,
+        "ease": "easeInOut"
+      }
+    }
+  },
+  "notification": {
+    "dropdown": {
+      "initial": {
+        "opacity": 0,
+        "y": -10,
+        "scale": 0.95
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0,
+        "scale": 1
+      },
+      "exit": {
+        "opacity": 0,
+        "y": -10,
+        "scale": 0.95
+      },
+      "transition": {
+        "duration": 0.2,
+        "ease": "easeOut"
+      }
+    },
+    "badge": {
+      "initial": {
+        "scale": 0
+      },
+      "animate": {
+        "scale": 1
+      },
+      "transition": {
+        "type": "spring",
+        "stiffness": 500,
+        "damping": 15
+      }
+    },
+    "redDot": {
+      "animate": {
+        "scale": [1, 1.2, 1]
+      },
+      "transition": {
+        "duration": 2,
+        "repeat": "Infinity",
+        "repeatType": "loop"
+      }
+    },
+    "itemHover": {
+      "backgroundColor": "#f1f5f9",
+      "transition": {
+        "duration": 0.2
+      }
+    },
+    "markAsRead": {
+      "duration": 0.3,
+      "ease": "easeInOut"
+    }
+  },
+  "modal": {
+    "overlay": {
+      "initial": {
+        "opacity": 0
+      },
+      "animate": {
+        "opacity": 1
+      },
+      "exit": {
+        "opacity": 0
+      },
+      "transition": {
+        "duration": 0.2
+      }
+    },
+    "content": {
+      "initial": {
+        "opacity": 0,
+        "scale": 0.9,
+        "y": 20
+      },
+      "animate": {
+        "opacity": 1,
+        "scale": 1,
+        "y": 0
+      },
+      "exit": {
+        "opacity": 0,
+        "scale": 0.9,
+        "y": 20
+      },
+      "transition": {
+        "duration": 0.3,
+        "ease": "easeOut"
+      }
+    }
+  },
+  "button": {
+    "hover": {
+      "scale": 1.02,
+      "transition": {
+        "duration": 0.2
+      }
+    },
+    "tap": {
+      "scale": 0.98
+    },
+    "loading": {
+      "rotate": 360,
+      "transition": {
+        "duration": 1,
+        "repeat": "Infinity",
+        "ease": "linear"
+      }
+    }
+  },
+  "table": {
+    "rowHover": {
+      "backgroundColor": "#f1f5f9",
+      "transition": {
+        "duration": 0.15
+      }
+    },
+    "loadingPulse": {
+      "opacity": [0.5, 1, 0.5],
+      "transition": {
+        "duration": 1.5,
+        "repeat": "Infinity",
+        "ease": "easeInOut"
+      }
+    }
+  },
+  "dropdown": {
+    "open": {
+      "initial": {
+        "opacity": 0,
+        "y": -10
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0
+      },
+      "exit": {
+        "opacity": 0,
+        "y": -10
+      },
+      "transition": {
+        "duration": 0.2,
+        "ease": "easeOut"
+      }
+    },
+    "itemHover": {
+      "backgroundColor": "#f1f5f9",
+      "paddingLeft": "1rem",
+      "transition": {
+        "duration": 0.2
+      }
+    }
+  },
+  "toast": {
+    "enter": {
+      "initial": {
+        "x": 400,
+        "opacity": 0
+      },
+      "animate": {
+        "x": 0,
+        "opacity": 1
+      },
+      "transition": {
+        "duration": 0.3,
+        "ease": "easeOut"
+      }
+    },
+    "exit": {
+      "x": 400,
+      "opacity": 0,
+      "transition": {
+        "duration": 0.2
+      }
+    }
+  },
+  "accordion": {
+    "expand": {
+      "height": "auto",
+      "opacity": 1,
+      "transition": {
+        "duration": 0.3,
+        "ease": "easeInOut"
+      }
+    },
+    "collapse": {
+      "height": 0,
+      "opacity": 0,
+      "transition": {
+        "duration": 0.3,
+        "ease": "easeInOut"
+      }
+    }
+  },
+  "stagger": {
+    "container": {
+      "animate": {
+        "transition": {
+          "staggerChildren": 0.1
+        }
+      }
+    },
+    "item": {
+      "initial": {
+        "opacity": 0,
+        "y": 20
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0
+      }
+    }
+  },
+  "loadingStates": {
+    "spinner": {
+      "rotate": 360,
+      "transition": {
+        "duration": 1,
+        "repeat": "Infinity",
+        "ease": "linear"
+      }
+    },
+    "skeleton": {
+      "opacity": [0.5, 1, 0.5],
+      "transition": {
+        "duration": 1.5,
+        "repeat": "Infinity",
+        "ease": "easeInOut"
+      }
+    },
+    "dots": {
+      "y": [0, -10, 0],
+      "transition": {
+        "duration": 0.6,
+        "repeat": "Infinity",
+        "ease": "easeInOut"
+      }
+    }
+  }
+}

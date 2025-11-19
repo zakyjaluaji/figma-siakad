@@ -1,0 +1,48 @@
+// Data dummy Ruang Kelas untuk 3 fakultas ISI Surakarta
+export const allRuangKelasData = [
+  // Fakultas Seni Pertunjukan (FSP)
+  { id: 1, gedung: "C", ruang: "C.2", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 40 },
+  { id: 2, gedung: "C", ruang: "C.3", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 35 },
+  { id: 3, gedung: "D", ruang: "D.3", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 30 },
+  { id: 4, gedung: "E", ruang: "E.1", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 45 },
+  { id: 5, gedung: "E", ruang: "E.2", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 40 },
+  { id: 6, gedung: "ETNO", ruang: "Etno.I.1 (Gamelan Jawa)", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 25 },
+  { id: 7, gedung: "ETNO", ruang: "Etno.II", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 30 },
+  { id: 8, gedung: "F", ruang: "F.2", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 35 },
+  { id: 9, gedung: "F", ruang: "F.I.1 (Lab. Komp)", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 30 },
+  { id: 10, gedung: "F", ruang: "F.I.2 (Studio Rec)", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 20 },
+  { id: 11, gedung: "PEND", ruang: "Pend.I.1", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 40 },
+  { id: 12, gedung: "PEND", ruang: "Pend.I.2", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 35 },
+  { id: 13, gedung: "TARI", ruang: "Tari.I.1", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 25 },
+  { id: 14, gedung: "TARI", ruang: "Tari.I.2", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 25 },
+  { id: 15, gedung: "TEATER", ruang: "Teater.I.1", fakultas: "Fakultas Seni Pertunjukan", kapasitas: 30 },
+  
+  // Fakultas Seni Rupa dan Desain (FSRD)
+  { id: 16, gedung: "A", ruang: "A.1.1", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 40 },
+  { id: 17, gedung: "A", ruang: "A.1.2", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 40 },
+  { id: 18, gedung: "A", ruang: "A.2.1 (Lab Komputer)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 35 },
+  { id: 19, gedung: "A", ruang: "A.2.2", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 35 },
+  { id: 20, gedung: "B", ruang: "B.1.1 (Studio Fotografi)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 25 },
+  { id: 21, gedung: "B", ruang: "B.1.2", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 30 },
+  { id: 22, gedung: "B", ruang: "B.2.1 (Studio Lukis)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 25 },
+  { id: 23, gedung: "B", ruang: "B.2.2 (Studio Patung)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 20 },
+  { id: 24, gedung: "DKV", ruang: "DKV.I.1 (Lab Multimedia)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 30 },
+  { id: 25, gedung: "DKV", ruang: "DKV.I.2", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 35 },
+  { id: 26, gedung: "DI", ruang: "DI.I.1 (Studio Interior)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 30 },
+  { id: 27, gedung: "DI", ruang: "DI.I.2", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 30 },
+  { id: 28, gedung: "KRIYA", ruang: "Kriya.I.1 (Studio Batik)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 20 },
+  { id: 29, gedung: "KRIYA", ruang: "Kriya.I.2 (Studio Tekstil)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 20 },
+  { id: 30, gedung: "KRIYA", ruang: "Kriya.I.3 (Studio Keramik)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 20 },
+  { id: 31, gedung: "FILM", ruang: "Film.I.1 (Studio Produksi)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 25 },
+  { id: 32, gedung: "FILM", ruang: "Film.I.2 (Lab Editing)", fakultas: "Fakultas Seni Rupa dan Desain", kapasitas: 25 },
+
+  // Fakultas Pascasarjana
+  { id: 33, gedung: "PASCA", ruang: "Pasca.I.1", fakultas: "Fakultas Pascasarjana", kapasitas: 30 },
+  { id: 34, gedung: "PASCA", ruang: "Pasca.I.2", fakultas: "Fakultas Pascasarjana", kapasitas: 30 },
+  { id: 35, gedung: "PASCA", ruang: "Pasca.II.1", fakultas: "Fakultas Pascasarjana", kapasitas: 25 },
+  { id: 36, gedung: "PASCA", ruang: "Pasca.II.2", fakultas: "Fakultas Pascasarjana", kapasitas: 25 },
+  { id: 37, gedung: "PASCA", ruang: "Pasca.II.3 (Lab Penelitian)", fakultas: "Fakultas Pascasarjana", kapasitas: 20 },
+  { id: 38, gedung: "PASCA", ruang: "Pasca.III.1 (Ruang Seminar)", fakultas: "Fakultas Pascasarjana", kapasitas: 50 },
+  { id: 39, gedung: "PASCA", ruang: "Pasca.III.2", fakultas: "Fakultas Pascasarjana", kapasitas: 30 },
+  { id: 40, gedung: "PASCA", ruang: "Pasca.III.3 (Perpustakaan)", fakultas: "Fakultas Pascasarjana", kapasitas: 40 },
+];
